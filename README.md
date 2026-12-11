@@ -2,6 +2,15 @@
 
 Static site built with [Eleventy (11ty)](https://www.11ty.dev/) using the GOV.UK Design System (Nunjucks components + GOV.UK styles).
 
+## Refreshing the data
+
+Data is currently being pulled from https://public.gds-idea.io/AI-tools-catalogue-pilot.html
+
+To refresh it, log in to the URL above, click "About" and "Download CSV" to `data/tools.csv`
+
+Check in this change and push to Github. Amplify will automatically build and deploy.
+
+
 ## Data
 
 - Default: reads `data/tools.csv` from this repository.
